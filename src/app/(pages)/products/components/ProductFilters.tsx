@@ -27,7 +27,7 @@ export default function ProductFilters({
         <SelectTrigger className="w-[180px] bg-card">
           <SelectValue placeholder="Semua Kategori" />
         </SelectTrigger>
-        <SelectContent>
+        <SelectContent className="bg-card">
           <SelectItem value="all">Semua Kategori</SelectItem>
           {categories.map((c) => (
             <SelectItem key={c} value={c}>
@@ -41,7 +41,7 @@ export default function ProductFilters({
         <SelectTrigger className="w-[180px] bg-card">
           <SelectValue placeholder="Urutkan Harga" />
         </SelectTrigger>
-        <SelectContent>
+        <SelectContent className="bg-card">
           <SelectItem value="default">Default</SelectItem>
           <SelectItem value="asc">Harga: Rendah → Tinggi</SelectItem>
           <SelectItem value="desc">Harga: Tinggi → Rendah</SelectItem>
